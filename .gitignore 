@@ -1,0 +1,27 @@
+# Игнорируем виртуальное окружение
+venv/
+.env/
+
+# Кеши Python
+__pycache__/
+*.py[cod]
+
+# Системные файлы macOS
+.DS_Store
+
+# Логи
+*.log
+
+# Файлы PyCharm
+.idea/
+
+# Токены, секретные ключи и конфигурации
+*.env
+.env.*
+config.json
+token.txt
+secret.txt
+
+# Кэш телеграм бота (если появится)
+*.session
+*.session-journal
